@@ -1,0 +1,54 @@
+/* Carregar pelo ajuste markdown-pdf.styles do VS Code.
+   Colocar este arquivo na mesma pasta do Markdown.
+   As regras atuam na impressao/exportacao, preservando o texto. */
+@media print {
+  h1, h2, h3, h4, h5, h6 {
+    break-after: avoid-page !important;
+    page-break-after: avoid !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Reforco no bloco imediatamente posterior ao titulo. */
+  h1 + *, h2 + *, h3 + *, h4 + *, h5 + *, h6 + * {
+    break-before: avoid-page !important;
+    page-break-before: avoid !important;
+  }
+
+  p, li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  figure, .figura, .katex-display {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Evita uma figura tao alta que nao caiba com titulo/legenda. */
+  img {
+    max-width: 100%;
+    max-height: 160mm;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+
+  p:has(> img:only-child) {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+
+  figcaption, p:has(> img:only-child) + p {
+    break-before: avoid-page;
+    page-break-before: avoid;
+  }
+
+  thead { display: table-header-group; }
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "markdown-pdf.styles": ["impressao_geologia.css"],
+  "markdown-pdf.stylesRelativePathFile": true
+}

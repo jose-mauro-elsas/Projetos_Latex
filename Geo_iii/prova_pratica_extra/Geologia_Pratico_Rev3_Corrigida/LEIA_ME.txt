@@ -1,0 +1,10 @@
+REVISÃO 3 — enquadramento das fotos, 26/10/2026.
+Extraia o ZIP inteiro e mantenha o Markdown junto da pasta fotos.
+Os enquadramentos são aplicados por HTML/CSS no Markdown; abrem no preview do VS Code.
+Os arquivos JPEG da pasta fotos são os originais completos, preservados para inspeção.
+Para exportar com Markdown PDF, acrescente às configurações existentes:
+"markdown-pdf.styles": ["impressao_amostras.css"],
+"markdown-pdf.stylesRelativePathFile": true
+As descrições e a revisão de processos geológicos foram mantidas.
+
+Alternativa: abra Visualizar_Amostras.html no navegador, mantendo a pasta fotos ao lado.
