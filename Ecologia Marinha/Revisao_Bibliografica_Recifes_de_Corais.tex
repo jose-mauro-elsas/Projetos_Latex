@@ -1,0 +1,298 @@
+% !TeX program = pdflatex
+% !BIB program = biber
+% Ecologia Marinha — UERJ
+% Template editável para revisão narrativa da literatura.
+% Compilar: pdflatex -> biber -> pdflatex -> pdflatex.
+% O bloco filecontents gera a bibliografia inicial na primeira compilação.
+% Se preferir exportar um .bib do Zotero, ajuste \addbibresource e as chaves.
+% Os campos entre colchetes são provisórios; apague-os após preenchê-los.
+\documentclass[12pt,a4paper]{article}
+
+\begin{filecontents*}{referencias_recifes_template.bib}
+@article{Silbiger2018,
+  author = {Silbiger, Nyssa J. and Nelson, Craig E. and Remple, Kristina and Sevilla, Jessica K. and Quinlan, Zachary A. and Putnam, Hollie M. and Fox, Michael D. and Donahue, Megan J.},
+  title = {Nutrient pollution disrupts key ecosystem functions on coral reefs},
+  journaltitle = {Proceedings of the Royal Society B: Biological Sciences},
+  year = {2018},
+  volume = {285},
+  number = {1880},
+  doi = {10.1098/rspb.2017.2718},
+  eid = {20172718}
+}
+
+@article{Zaneveld2016,
+  author = {Zaneveld, Jesse R. and Burkepile, Deron E. and Shantz, Andrew A. and Pritchard, Catharine E. and McMinds, Ryan and Payet, Jérôme P. and Welsh, Rory and Correa, Adrienne M. S. and Lemoine, Nathan P. and Rosales, Stephanie and Fuchs, Corinne and Maynard, Jeffrey A. and Thurber, Rebecca Vega},
+  title = {Overfishing and nutrient pollution interact with temperature to disrupt coral reefs down to microbial scales},
+  journaltitle = {Nature Communications},
+  year = {2016},
+  volume = {7},
+  number = {1},
+  doi = {10.1038/ncomms11833},
+  eid = {11833}
+}
+
+@article{Lamb2018,
+  author = {Lamb, Joleah B. and Willis, Bette L. and Fiorenza, Evan A. and Couch, Courtney S. and Howard, Robert and Rader, Douglas N. and True, James D. and Kelly, Lisa A. and Ahmad, Awaludinnoer and Jompa, Jamaluddin and Harvell, C. Drew},
+  title = {Plastic waste associated with disease on coral reefs},
+  journaltitle = {Science},
+  year = {2018},
+  volume = {359},
+  number = {6374},
+  doi = {10.1126/science.aar3320},
+  pages = {460--462}
+}
+
+@article{Wakwella2020,
+  author = {Wakwella, Ama and Mumby, Peter J. and Roff, George},
+  title = {Sedimentation and overfishing drive changes in early succession and coral recruitment},
+  journaltitle = {Proceedings of the Royal Society B: Biological Sciences},
+  year = {2020},
+  volume = {287},
+  number = {1941},
+  doi = {10.1098/rspb.2020.2575},
+  eid = {20202575}
+}
+
+@article{PlazasGomez2025,
+  author = {Plazas-Gómez, Ramón Alejandro and Bejarano, Sonia and Magneville, Camille and Fujitani, Marie},
+  title = {Beyond taxonomy: A functional approach reveals patterns of reef fish response to wastewater pollution},
+  journaltitle = {Marine Pollution Bulletin},
+  year = {2025},
+  volume = {216},
+  doi = {10.1016/j.marpolbul.2025.118024},
+  eid = {118024}
+}
+\end{filecontents*}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=3cm,left=3cm,bottom=2cm,right=2cm]{geometry}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{csquotes}
+\usepackage{booktabs,tabularx,array,longtable}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{placeins}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage[backend=biber,style=abnt,sorting=nyt]{biblatex}
+\addbibresource{referencias_recifes_template.bib}
+\usepackage[hidelinks]{hyperref}
+
+\onehalfspacing
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\preencher}[1]{\textcolor{gray}{\textit{[#1]}}}
+\newcommand{\palavraschave}[1]{\par\noindent\textbf{Palavras-chave:} #1}
+
+\title{\textbf{Efeitos da poluição sobre os recifes de corais e suas comunidades biológicas associadas: uma revisão da literatura}}
+\author{\preencher{Nome do autor}\\[0.3em]
+\small Universidade do Estado do Rio de Janeiro (UERJ)\\
+\small Graduação em Oceanografia -- Disciplina de Ecologia Marinha\\
+\small Docente: \preencher{Nome do professor}}
+\date{Rio de Janeiro -- 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+% Escreva o resumo por último. Sugestão: 150--250 palavras, se não houver
+% orientação específica do docente. Não inclua resultados ainda não analisados.
+\preencher{Contextualização, objetivo, tipo de revisão, procedimento de seleção, principais resultados e conclusão.}
+\end{abstract}
+\palavraschave{Recifes de corais; poluição marinha; biodiversidade; ecologia recifal; resiliência ecológica.}
+
+\section{Introdução}
+% Sugestão de sequência: importância dos recifes -> funções ecológicas e
+% organismos associados -> pressões antrópicas -> problema e justificativa.
+% Cite as fontes à medida que redigir. Ex.: \textcite{Lamb2018} ou
+% \parencite{Lamb2018,Zaneveld2016}.
+\preencher{Contextualizar os recifes de corais, sua biodiversidade e importância ecológica. Apresentar as fontes de poluição, o problema de pesquisa e a justificativa da revisão.}
+
+\subsection{Questão norteadora}
+De que maneira a poluição de origem antrópica altera a estrutura, a biodiversidade, as interações biológicas e o funcionamento dos ecossistemas recifais?
+
+\section{Objetivos}
+% Os objetivos abaixo são sugestões editáveis. Ajuste-os ao escopo final.
+\subsection{Objetivo geral}
+Analisar, com base na literatura científica, os efeitos da poluição de origem antrópica sobre a estrutura, a biodiversidade e o funcionamento dos ecossistemas recifais.
+
+\subsection{Objetivos específicos}
+\begin{itemize}
+  \item Identificar os tipos de poluição abordados nos estudos selecionados;
+  \item Investigar os efeitos sobre a sobrevivência e o recrutamento dos corais;
+  \item Avaliar alterações nas comunidades biológicas associadas aos recifes;
+  \item Analisar os mecanismos de controle ecológico \textit{top-down} e \textit{bottom-up};
+  \item Discutir as implicações para a resistência e a resiliência dos ecossistemas recifais.
+\end{itemize}
+
+\section{Metodologia}
+\subsection{Tipo de revisão e delimitação}
+% Não denomine revisão sistemática sem um protocolo compatível e executado.
+\preencher{Descrever a revisão narrativa com critérios explícitos de busca e seleção e abordagem qualitativa e comparativa. Delimitar o escopo temático, espacial e temporal.}
+
+\subsection{Estratégia de busca bibliográfica}
+% Registre o que realmente foi feito, inclusive buscas assistidas, referências
+% encontradas por outras vias e eventuais alterações nos critérios.
+% Não invente contagens, datas, expressões ou filtros retrospectivamente.
+\preencher{Informar a data ou período efetivo das buscas, ferramenta(s) utilizada(s), expressões de busca, filtros aplicados e outras formas de localização de artigos.}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Registro dos parâmetros da busca bibliográfica.}
+\label{tab:busca}
+\begin{tabularx}{\textwidth}{@{}p{0.31\textwidth}Y@{}}
+\toprule
+\textbf{Parâmetro} & \textbf{Registro} \\
+\midrule
+Ferramenta de busca & Google Acadêmico \preencher{confirmar e acrescentar outras fontes} \\
+Data(s) de busca & \preencher{Datas efetivas} \\
+Período de publicação & 2016--2026 \preencher{confirmar filtro efetivo} \\
+Idioma & \preencher{Idioma(s) efetivamente aceito(s)} \\
+Ordenação & \preencher{Relevância ou data} \\
+Expressões de busca & \preencher{Transcrever as expressões utilizadas} \\
+Registros encontrados & \preencher{Contagem, se registrada} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+% Exemplos de expressões sugeridas na etapa de planejamento (não são prova de uso):
+% "coral reefs" pollution impacts biodiversity
+% "coral reefs" pollution "community structure"
+% "coral reefs" pollution "ecosystem functioning"
+% "coral reefs" pollution "reef fish" diversity
+
+\subsection{Critérios de avaliação e seleção}
+% Diferencie critérios obrigatórios de preferenciais. DOI, indexação e quartil
+% são indicadores bibliográficos, não provas de validade metodológica.
+% A falta de acesso integral limita a análise, mas não implica baixa qualidade.
+\preencher{Explicar os critérios efetivamente adotados para inclusão e exclusão, o procedimento de triagem e a regra de decisão final.}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Critérios da matriz de avaliação bibliográfica.}
+\label{tab:criterios}
+\begin{tabularx}{\textwidth}{@{}c Y Y@{}}
+\toprule
+\textbf{N.} & \textbf{Critério} & \textbf{Evidência ou verificação} \\
+\midrule
+1 & Revisão por pares & Política editorial ou registro específico do artigo \\
+2 & Presença de DOI & Metadados do Zotero e página do artigo \\
+3 & Indexação na Scopus ou Web of Science & Base oficial e cobertura no ano de publicação \\
+4 & Preferência por periódico Q1 & SCImago: categoria e ano de referência \\
+5 & Período de publicação & Ano registrado no artigo \\
+6 & Metodologia claramente definida & Leitura crítica da seção de métodos \\
+7 & Pertinência temática & Objetivo, resumo e texto integral \\
+8 & Acesso ao texto integral & Disponibilidade e conferência do PDF \\
+9 & Complementaridade & Comparação entre os estudos selecionados \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+\subsection{Organização e avaliação dos artigos}
+% A matriz original atribui 1 ponto a Sim e 0 a Não; Pendente não é um Não.
+% Informe se houve pesos, limiar de inclusão ou exceções. Não invente limiar.
+\preencher{Descrever o uso do Zotero para organizar referências e PDFs e do Excel para registrar a avaliação. Explicar como foram registradas as evidências, a pontuação e as pendências.}
+
+\subsection{Procedimento de análise e síntese}
+\preencher{Descrever o fichamento dos estudos: objetivos, desenho metodológico, agentes de perturbação, organismos, resultados, limitações e relações com os conceitos de Ecologia Marinha. Explicar a comparação qualitativa entre os estudos.}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+ node distance=4.5mm,
+ etapa/.style={draw=black!55,rounded corners=2pt,align=center,text width=10cm,inner sep=4pt,font=\small},
+ seta/.style={-{Stealth[length=2mm]},thick,draw=black!65}]
+\node[etapa] (a) {Definição do tema e dos objetivos};
+\node[etapa,below=of a] (b) {Busca bibliográfica e registro das expressões e filtros};
+\node[etapa,below=of b] (c) {Triagem por título e resumo};
+\node[etapa,below=of c] (d) {Organização das referências e PDFs no Zotero};
+\node[etapa,below=of d] (e) {Avaliação multicritério no Excel e seleção};
+\node[etapa,below=of e] (f) {Leitura integral e fichamento crítico};
+\node[etapa,below=of f] (g) {Síntese comparativa e discussão ecológica};
+\foreach \x/\y in {a/b,b/c,c/d,d/e,e/f,f/g}{\draw[seta] (\x) -- (\y);}
+\end{tikzpicture}
+\caption{Fluxo metodológico proposto para a revisão bibliográfica. Ajustar às etapas efetivamente realizadas.}
+\label{fig:workflow}
+\end{figure}
+\FloatBarrier
+
+\section{Resultados}
+\subsection{Seleção e caracterização dos estudos}
+% Cinco artigos atualmente na coleção; confirme a seleção após finalizar a matriz.
+\preencher{Informar o número final de estudos, os motivos de exclusão quando registrados e a caracterização do conjunto. Não apresentar o conjunto como exaustivo.}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Caracterização preliminar dos artigos selecionados.}
+\label{tab:artigos}
+\begin{tabularx}{\textwidth}{@{}p{0.26\textwidth}Y Y@{}}
+\toprule
+\textbf{Referência} & \textbf{Agente de perturbação} & \textbf{Aspecto ecológico} \\
+\midrule
+\textcite{Lamb2018} & Resíduos plásticos & Doenças dos corais \\
+\textcite{Silbiger2018} & Enriquecimento por nutrientes & Funções ecossistêmicas \\
+\textcite{Zaneveld2016} & Nutrientes, sobrepesca e temperatura & Interações ecológicas e microbioma \\
+\textcite{Wakwella2020} & Sedimentação e sobrepesca & Sucessão e recrutamento \\
+\textcite{PlazasGomez2025} & Efluentes & Diversidade funcional dos peixes \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+\subsection{Principais evidências científicas}
+% Para cada estudo, apresente desenho de pesquisa, principais resultados
+% (com valores, unidades e contexto quando pertinentes) e limitações.
+% Distinga associação estatística de relação causal.
+\subsubsection{Resíduos plásticos e doenças dos corais}
+\preencher{Sintetizar o estudo de \textcite{Lamb2018}.}
+\subsubsection{Enriquecimento por nutrientes e funções ecossistêmicas}
+\preencher{Sintetizar o estudo de \textcite{Silbiger2018}.}
+\subsubsection{Interação entre nutrientes, sobrepesca e temperatura}
+\preencher{Sintetizar o estudo de \textcite{Zaneveld2016}.}
+\subsubsection{Sedimentação, sucessão e recrutamento}
+\preencher{Sintetizar o estudo de \textcite{Wakwella2020}.}
+\subsubsection{Efluentes e comunidades de peixes recifais}
+\preencher{Sintetizar a revisão de \textcite{PlazasGomez2025}.}
+
+\section{Discussão}
+% Integre os trabalhos por mecanismos e conceitos, sem repetir apenas os resumos.
+% Compare escalas, métodos, contextos ambientais e limites de generalização.
+\subsection{Efeitos sobre indivíduos, populações e comunidades}
+\preencher{Discutir doenças, mortalidade, recrutamento, simbiose e estrutura das comunidades, conforme sustentado pelos estudos.}
+\subsection{Interações ecológicas e controles \textit{top-down} e \textit{bottom-up}}
+\preencher{Relacionar herbivoria, nutrientes, competição entre corais e algas e efeitos combinados de perturbações.}
+\subsection{Biodiversidade, funcionamento e resiliência dos recifes}
+\preencher{Discutir diversidade taxonômica e funcional, habitat, funções ecossistêmicas e capacidade de recuperação.}
+\subsection{Limitações da revisão e lacunas de conhecimento}
+\preencher{Identificar limitações da busca, do número de artigos, da seleção e dos próprios estudos. Considerar diferenças geográficas e metodológicas e possíveis lacunas.}
+
+\section{Conclusão}
+% Responda à questão norteadora e aos objetivos. Não introduza novos resultados.
+\preencher{Sintetizar as evidências integradas, as implicações ecológicas e, se pertinente, recomendações ou questões para estudos futuros.}
+
+% As cinco referências são geradas a partir dos metadados exportados do Zotero.
+% As citações já inseridas na tabela garantem a inclusão na bibliografia.
+\printbibliography[title={Referências}]
+
+% Apêndice opcional: retire se não fizer parte do trabalho.
+\clearpage
+\appendix
+\section{Matriz de avaliação bibliográfica}
+% Inserir os resultados finais da primeira planilha Excel. Para reproduzir a
+% matriz completa, é possível exportá-la como PDF ou imagem e usar includegraphics.
+\preencher{Inserir a matriz de avaliação preenchida, com pontuação, pendências, evidências e decisão de inclusão.}
+
+\end{document}
