@@ -66,7 +66,7 @@
 
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[brazil]{babel}
+\usepackage[brazilian]{babel}
 \usepackage{lmodern}
 \usepackage{microtype}
 \usepackage[a4paper,top=3cm,left=3cm,bottom=2cm,right=2cm]{geometry}
@@ -92,18 +92,26 @@
 \widowpenalty=10000
 \displaywidowpenalty=10000
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
-\newcommand{\preencher}[1]{\textcolor{gray}{\textit{[#1]}}}
+\newcommand{\preencher}[1]{{\color{gray}\itshape [#1]}}
 \newcommand{\palavraschave}[1]{\par\noindent\textbf{Palavras-chave:} #1}
 
-\title{\textbf{Efeitos da poluição sobre os recifes de corais e suas comunidades biológicas associadas: uma revisão da literatura}}
-\author{\preencher{Nome do autor}\\[0.3em]
-\small Universidade do Estado do Rio de Janeiro (UERJ)\\
-\small Graduação em Oceanografia -- Disciplina de Ecologia Marinha\\
-\small Docente: \preencher{Nome do professor}}
-\date{Rio de Janeiro -- 2026}
-
+% Cabeçalho explícito: evita a tabela interna de \maketitle e a
+% expansão dos comandos de formatação no campo \author.
 \begin{document}
-\maketitle
+\begin{center}
+  {\LARGE\bfseries Efeitos da poluição sobre os recifes de corais e suas comunidades biológicas associadas: uma revisão da literatura\par}
+  \vspace{1em}
+  {\large\color{black}\itshape Jose Mauro Elsas\\ Israel Oliveira Carneiro\\ Miguel Gayani\par}
+
+
+  \vspace{0.3em}
+  {\small Universidade do Estado do Rio de Janeiro (UERJ)\par
+  Graduação em Oceanografia -- Disciplina de Ecologia Marinha\par
+  Docentes: Prof. Dr. Joel Christopher Creed\\ Profa. Dra. Beatriz Grosso Fleury\par}
+  \vspace{0.7em}
+  Rio de Janeiro -- 2026\par
+\end{center}
+\vspace{0.5em}
 
 \begin{abstract}
 % Escreva o resumo por último. Sugestão: 150--250 palavras, se não houver
@@ -117,35 +125,62 @@
 % organismos associados -> pressões antrópicas -> problema e justificativa.
 % Cite as fontes à medida que redigir. Ex.: \textcite{Lamb2018} ou
 % \parencite{Lamb2018,Zaneveld2016}.
-\preencher{Contextualizar os recifes de corais, sua biodiversidade e importância ecológica. Apresentar as fontes de poluição, o problema de pesquisa e a justificativa da revisão.}
+Os recifes de corais são de grande importância ecológica, pois, além de protegerem a linha de costa pela dissipação de parte da energia das ondas, abrigam uma importante parcela da biodiversidade marinha. Peixes, crustáceos, moluscos, microalgas e macroalgas coexistem, formando comunidades biológicas complexas. Os corais construtores de recifes tropicais estabelecem relações simbióticas com organismos fotossintetizantes, denominados zooxantelas, e, por sua vez, proporcionam abrigo, alimento e proteção contra predadores a diversas espécies marinhas.
+
+A sobrepesca exerce significativa pressão sobre os ecossistemas recifais, assim como a poluição por resíduos plásticos e efluentes urbanos. Alterações na disponibilidade e na concentração de nutrientes podem comprometer o equilíbrio ecológico dessas comunidades, enquanto a presença de resíduos plásticos pode favorecer a ocorrência de doenças nos corais.
+
+Além disso, a o percentual de $\mathrm{CO_2}$ dissolvido na água possibilita a formação de ácido carbônico que por sua vez reage com o carbonato de cálcio dos recifes agindo fortemente no branqueamento dos corais.
+
+Diante desse cenário, torna-se importante compreender os impactos da poluição sobre os recifes de corais e suas comunidades biológicas associadas, particularmente no que se refere à biodiversidade, às interações ecológicas e ao funcionamento desses ecossistemas.
 
 \subsection{Questão norteadora}
+
 De que maneira a poluição de origem antrópica altera a estrutura, a biodiversidade, as interações biológicas e o funcionamento dos ecossistemas recifais?
 
 \section{Objetivos}
 % Os objetivos abaixo são sugestões editáveis. Ajuste-os ao escopo final.
 \subsection{Objetivo geral}
-Analisar, com base na literatura científica, os efeitos da poluição de origem antrópica sobre a estrutura, a biodiversidade e o funcionamento dos ecossistemas recifais.
 
+Identificar, avaliar e selecionar artigos científicos
+que possam servir de base teórica para uma pesquisa
+sobre os efeitos da poluição de origem antrópica
+sobre a estrutura, a biodiversidade e o funcionamento
+dos ecossistemas recifais.
 \subsection{Objetivos específicos}
+
 \begin{itemize}
-  \item Identificar os tipos de poluição abordados nos estudos selecionados;
-  \item Investigar os efeitos sobre a sobrevivência e o recrutamento dos corais;
-  \item Avaliar alterações nas comunidades biológicas associadas aos recifes;
-  \item Analisar os mecanismos de controle ecológico \textit{top-down} e \textit{bottom-up};
-  \item Discutir as implicações para a resistência e a resiliência dos ecossistemas recifais.
+
+    \item Estabelecer critérios de busca e seleção
+    de artigos científicos;
+
+    \item Identificar publicações científicas
+    relacionadas aos efeitos da poluição sobre
+    os ecossistemas recifais;
+
+    \item Verificar a confiabilidade e a relevância
+    científica dos periódicos;
+
+    \item Avaliar a pertinência temática e a clareza
+    metodológica dos artigos encontrados;
+
+    \item Identificar relações de complementaridade
+    entre os artigos selecionados;
+
+    \item Constituir uma base bibliográfica que
+    permita fundamentar uma pesquisa sob a
+    perspectiva da Ecologia Marinha.
+
 \end{itemize}
 
 \section{Metodologia}
 \subsection{Tipo de revisão e delimitação}
 % Não denomine revisão sistemática sem um protocolo compatível e executado.
-\preencher{Descrever a revisão narrativa com critérios explícitos de busca e seleção e abordagem qualitativa e comparativa. Delimitar o escopo temático, espacial e temporal.}
-
+A revisão foi feita em artigos publicados em periódicos de prestígio internacional no período entre 2016 e 2026 que fossem revisados por pares. Os artigos têm DOI (Digital Object Identifier) em publicações de prestígio reconhecido. 
 \subsection{Estratégia de busca bibliográfica}
 % Registre o que realmente foi feito, inclusive buscas assistidas, referências
 % encontradas por outras vias e eventuais alterações nos critérios.
 % Não invente contagens, datas, expressões ou filtros retrospectivamente.
-\preencher{Informar a data ou período efetivo das buscas, ferramenta(s) utilizada(s), expressões de busca, filtros aplicados e outras formas de localização de artigos.}
+No última semana de 2026 os artigos fora pesquisados no Google Acadêmico dentro de um período de dez anos em qualquer idioma.  
 
 \begin{table}[htbp]
 \centering\small
@@ -153,15 +188,14 @@ Analisar, com base na literatura científica, os efeitos da poluição de origem
 \label{tab:busca}
 \begin{tabularx}{\textwidth}{@{}p{0.31\textwidth}Y@{}}
 \toprule
-\textbf{Parâmetro} & \textbf{Registro} \\
+\textbf{Parâmetro} & \textbf{Registro}\\
 \midrule
-Ferramenta de busca & Google Acadêmico \preencher{confirmar e acrescentar outras fontes} \\
-Data(s) de busca & \preencher{Datas efetivas} \\
-Período de publicação & 2016--2026 \preencher{confirmar filtro efetivo} \\
-Idioma & \preencher{Idioma(s) efetivamente aceito(s)} \\
-Ordenação & \preencher{Relevância ou data} \\
-Expressões de busca & \preencher{Transcrever as expressões utilizadas} \\
-Registros encontrados & \preencher{Contagem, se registrada} \\
+Ferramenta de busca & Google Acadêmico \\
+Data(s) de busca & 26/11/2026 \\
+Período de publicação & 2016--2026\\
+Idioma & Qualquer Idioma\\
+Ordenação & Relevância e data\\
+Expressões de busca & Recifes; Corais; Poluição \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -177,7 +211,7 @@ Registros encontrados & \preencher{Contagem, se registrada} \\
 % Diferencie critérios obrigatórios de preferenciais. DOI, indexação e quartil
 % são indicadores bibliográficos, não provas de validade metodológica.
 % A falta de acesso integral limita a análise, mas não implica baixa qualidade.
-\preencher{Explicar os critérios efetivamente adotados para inclusão e exclusão, o procedimento de triagem e a regra de decisão final.}
+A ideia central é atender aos nove critérios da tabela abaixo, porém não são critérios inflexíveis, podendo até observar outras condições, caso existam.
 
 \begin{table}[htbp]
 \centering\small
@@ -202,9 +236,20 @@ Registros encontrados & \preencher{Contagem, se registrada} \\
 \FloatBarrier
 
 \subsection{Organização e avaliação dos artigos}
-% A matriz original atribui 1 ponto a Sim e 0 a Não; Pendente não é um Não.
-% Informe se houve pesos, limiar de inclusão ou exceções. Não invente limiar.
-\preencher{Descrever o uso do Zotero para organizar referências e PDFs e do Excel para registrar a avaliação. Explicar como foram registradas as evidências, a pontuação e as pendências.}
+
+Foi criada uma coleção no Zotero para organizar as referências bibliográficas e os respectivos arquivos PDF dos artigos encontrados por meio das buscas no
+Google Acadêmico. O uso desse gerenciador bibliográfico facilitou a consulta aos metadados de cada publicação.
+
+Os metadados foram utilizados para verificar informações como o DOI e o ano de publicação, além de subsidiar a consulta a fontes externas para a confirmação da
+revisão por pares, da indexação e da classificação dos periódicos por quartis.
+
+A avaliação de outros critérios, como a pertinência temática, a clareza da descrição da metodologia científica e a complementaridade entre os artigos,
+dependeu da leitura e da análise de seu conteúdo.
+
+Para sistematizar o processo de avaliação, foi elaborada uma matriz de nove critérios em uma planilha Excel.
+A cada critério foi atribuído o mesmo peso, sendo conferido um ponto para cada critério atendido e zero para cada critério não atendido, resultando em uma pontuação máxima de nove pontos por artigo.
+
+Os critérios cuja verificação ainda não havia sido concluída foram classificados como pendentes, não sendo considerados resultados negativos.
 
 \subsection{Procedimento de análise e síntese}
 \preencher{Descrever o fichamento dos estudos: objetivos, desenho metodológico, agentes de perturbação, organismos, resultados, limitações e relações com os conceitos de Ecologia Marinha. Explicar a comparação qualitativa entre os estudos.}

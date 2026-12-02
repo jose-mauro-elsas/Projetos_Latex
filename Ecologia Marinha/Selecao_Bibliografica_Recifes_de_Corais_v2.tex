@@ -1,0 +1,600 @@
+% !TeX program = pdflatex
+% !BIB program = biber
+% Ecologia Marinha — UERJ
+% Versão 2 — seleção e avaliação bibliográfica para uma pesquisa posterior.
+% Compilar: pdflatex -> biber -> pdflatex -> pdflatex.
+% O bloco filecontents gera a bibliografia inicial na primeira compilação.
+% Se preferir exportar um .bib do Zotero, ajuste \addbibresource e as chaves.
+% Os campos entre colchetes são provisórios; apague-os após preenchê-los.
+\documentclass[12pt,a4paper]{article}
+
+\begin{filecontents*}[overwrite]{referencias_recifes_selecao_v2.bib}
+@article{Silbiger2018,
+  author = {Silbiger, Nyssa J. and Nelson, Craig E. and Remple, Kristina and Sevilla, Jessica K. and Quinlan, Zachary A. and Putnam, Hollie M. and Fox, Michael D. and Donahue, Megan J.},
+  title = {Nutrient pollution disrupts key ecosystem functions on coral reefs},
+  journaltitle = {Proceedings of the Royal Society B: Biological Sciences},
+  year = {2018},
+  volume = {285},
+  number = {1880},
+  doi = {10.1098/rspb.2017.2718},
+  eid = {20172718}
+}
+
+@article{Zaneveld2016,
+  author = {Zaneveld, Jesse R. and Burkepile, Deron E. and Shantz, Andrew A. and Pritchard, Catharine E. and McMinds, Ryan and Payet, Jérôme P. and Welsh, Rory and Correa, Adrienne M. S. and Lemoine, Nathan P. and Rosales, Stephanie and Fuchs, Corinne and Maynard, Jeffrey A. and Thurber, Rebecca Vega},
+  title = {Overfishing and nutrient pollution interact with temperature to disrupt coral reefs down to microbial scales},
+  journaltitle = {Nature Communications},
+  year = {2016},
+  volume = {7},
+  number = {1},
+  doi = {10.1038/ncomms11833},
+  eid = {11833}
+}
+
+@article{Lamb2018,
+  author = {Lamb, Joleah B. and Willis, Bette L. and Fiorenza, Evan A. and Couch, Courtney S. and Howard, Robert and Rader, Douglas N. and True, James D. and Kelly, Lisa A. and Ahmad, Awaludinnoer and Jompa, Jamaluddin and Harvell, C. Drew},
+  title = {Plastic waste associated with disease on coral reefs},
+  journaltitle = {Science},
+  year = {2018},
+  volume = {359},
+  number = {6374},
+  doi = {10.1126/science.aar3320},
+  pages = {460--462}
+}
+
+@article{Wakwella2020,
+  author = {Wakwella, Ama and Mumby, Peter J. and Roff, George},
+  title = {Sedimentation and overfishing drive changes in early succession and coral recruitment},
+  journaltitle = {Proceedings of the Royal Society B: Biological Sciences},
+  year = {2020},
+  volume = {287},
+  number = {1941},
+  doi = {10.1098/rspb.2020.2575},
+  eid = {20202575}
+}
+
+@article{PlazasGomez2025,
+  author = {Plazas-Gómez, Ramón Alejandro and Bejarano, Sonia and Magneville, Camille and Fujitani, Marie},
+  title = {Beyond taxonomy: A functional approach reveals patterns of reef fish response to wastewater pollution},
+  journaltitle = {Marine Pollution Bulletin},
+  year = {2025},
+  volume = {216},
+  doi = {10.1016/j.marpolbul.2025.118024},
+  eid = {118024}
+}
+
+@article{CaldeiraWickett2003,
+  author       = {Caldeira, Ken and Wickett, Michael E.},
+  title        = {Anthropogenic carbon and ocean pH},
+  journaltitle = {Nature},
+  year         = {2003},
+  volume       = {425},
+  pages        = {365},
+  doi          = {10.1038/425365a}
+}
+
+@article{Doney2009,
+  author       = {Doney, Scott C. and Fabry, Victoria J.
+                  and Feely, Richard A. and Kleypas, Joan A.},
+  title        = {Ocean Acidification: The Other {CO2} Problem},
+  journaltitle = {Annual Review of Marine Science},
+  year         = {2009},
+  volume       = {1},
+  pages        = {169--192},
+  doi          = {10.1146/annurev.marine.010908.163834}
+}
+
+@article{Kroeker2013,
+  author       = {Kroeker, Kristy J. and Kordas, Rebecca L.
+                  and Crim, Ryan and Hendriks, Iris E.
+                  and Ramajo, Laura and Singh, Gerald S.
+                  and Duarte, Carlos M.
+                  and Gattuso, Jean-Pierre},
+  title        = {Impacts of ocean acidification on marine
+                  organisms: quantifying sensitivities
+                  and interaction with warming},
+  journaltitle = {Global Change Biology},
+  year         = {2013},
+  volume       = {19},
+  number       = {6},
+  pages        = {1884--1896},
+  doi          = {10.1111/gcb.12179}
+}
+\end{filecontents*}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=3cm,left=3cm,bottom=2cm,right=2cm]{geometry}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{csquotes}
+\usepackage{booktabs,tabularx,array,longtable}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{placeins}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage[backend=biber,style=abnt,sorting=nyt]{biblatex}
+\addbibresource{referencias_recifes_selecao_v2.bib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{pdfpages}
+\usepackage{helvet}
+\definecolor{corapendice}{HTML}{183344}
+
+\onehalfspacing
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\preencher}[1]{{\color{gray}\itshape [#1]}}
+\newcommand{\palavraschave}[1]{\par\noindent\textbf{Palavras-chave:} #1}
+
+% Cabeçalho explícito: evita a tabela interna de \maketitle e a
+% expansão dos comandos de formatação no campo \author.
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries Seleção e avaliação de referências bibliográficas para o estudo dos efeitos da poluição sobre os recifes de corais e suas comunidades biológicas associadas\par}
+  \vspace{1em}
+  {\large\color{black}\itshape Jose Mauro Elsas\\ Israel Oliveira Carneiro\\ Miguel Gayani\par}
+
+
+  \vspace{0.3em}
+  {\small Universidade do Estado do Rio de Janeiro (UERJ)\par
+  Graduação em Oceanografia -- Disciplina de Ecologia Marinha\par
+  Docentes: Prof. Dr. Joel Christopher Creed\\ Profa. Dra. Beatriz Grosso Fleury\par}
+  \vspace{0.7em}
+  Rio de Janeiro -- 2026\par
+\end{center}
+\vspace{0.5em}
+
+\begin{abstract}
+% Escreva o resumo por último. Sugestão: 150--250 palavras, se não houver
+% orientação específica do docente. Não inclua resultados ainda não analisados.
+Os recifes de corais apresentam grande importância ecológica, uma vez que proporcionam abrigo e alimento a inúmeras espécies marinhas, além de contribuírem para a proteção da linha de costa pela dissipação de parte da energia das ondas. Com o objetivo de selecionar artigos científicos que possam fundamentar uma pesquisa sobre os impactos da poluição nos recifes de corais e na biota associada, realizou-se um levantamento bibliográfico no Google Acadêmico, abrangendo publicações do período de 2016 a 2026. O Zotero foi utilizado para a organização das referências e a consulta aos metadados, enquanto uma matriz de avaliação composta por nove critérios foi elaborada em planilha Excel. Priorizou-se a seleção de artigos publicados em periódicos classificados no primeiro quartil (Q1) do CiteScore, considerando também a pertinência temática, a clareza metodológica e a complementaridade dos estudos. Foram selecionados cinco artigos, publicados em quatro periódicos científicos, todos aprovados para compor a base bibliográfica da pesquisa proposta. Considera-se, portanto, que o conjunto bibliográfico selecionado é adequado para fundamentar a pesquisa proposta, observadas as limitações de abrangência temática identificadas neste trabalho.
+
+\end{abstract}
+\palavraschave{Recifes de corais; poluição marinha; ecologia recifal; seleção bibliográfica; avaliação bibliográfica.}
+
+\section{Introdução}
+% Sugestão de sequência: importância dos recifes -> funções ecológicas e
+% organismos associados -> pressões antrópicas -> problema e justificativa.
+% Cite as fontes à medida que redigir. Ex.: \textcite{Lamb2018} ou
+% \parencite{Lamb2018,Zaneveld2016}.
+% Inserir referências específicas para proteção costeira, biodiversidade e simbiose.
+Os recifes de corais são de grande importância ecológica, pois, além de protegerem a linha de costa pela dissipação de parte da energia das ondas, abrigam uma importante parcela da biodiversidade marinha. Peixes, crustáceos, moluscos, microalgas e macroalgas coexistem, formando comunidades biológicas complexas. Os corais construtores de recifes tropicais estabelecem relações simbióticas com organismos fotossintetizantes, denominados zooxantelas, e, por sua vez, proporcionam abrigo, alimento e proteção contra predadores a diversas espécies marinhas.
+
+A sobrepesca exerce significativa pressão sobre os ecossistemas recifais, assim como a poluição por resíduos plásticos e efluentes urbanos. Alterações na disponibilidade e na concentração de nutrientes podem comprometer o equilíbrio ecológico dessas comunidades, enquanto a presença de resíduos plásticos pode favorecer a ocorrência de doenças nos corais \parencite{Zaneveld2016,Silbiger2018,Lamb2018,PlazasGomez2025}.
+
+% A acidificação é uma ameaça distinta do branqueamento, que está
+% frequentemente associado ao estresse térmico. Inserir fonte específica.
+Além disso, o aumento da concentração de $\mathrm{CO_2}$ de origem antrópica dissolvido na água do mar altera o equilíbrio do sistema carbonato, reduzindo o pH e a disponibilidade de íons carbonato ($\mathrm{CO_3^{2-}}$). Esse processo, denominado acidificação oceânica, pode comprometer a calcificação dos corais e constitui outra pressão ambiental sobre os ecossistemas recifais
+\parencite{CaldeiraWickett2003,Doney2009,Kroeker2013}.
+
+Diante desse cenário, torna-se importante reunir uma base bibliográfica pertinente e cientificamente fundamentada para uma pesquisa sobre os impactos da poluição nos recifes de corais e suas comunidades biológicas associadas, particularmente no que se refere à biodiversidade, às interações ecológicas e ao funcionamento desses ecossistemas. O presente trabalho concentra-se na identificação, avaliação e seleção dos artigos que poderão subsidiar essa pesquisa.
+
+\subsection{Questão norteadora}
+
+Quais artigos científicos apresentam pertinência temática, consistência metodológica e credibilidade editorial suficientes para fundamentar uma pesquisa sobre os efeitos da poluição de origem antrópica nos ecossistemas recifais?
+
+% Questão reservada à pesquisa posterior: de que maneira a poluição altera
+% a estrutura, a biodiversidade, as interações e o funcionamento dos recifes?
+
+\section{Objetivos}
+% Os objetivos abaixo são sugestões editáveis. Ajuste-os ao escopo final.
+\subsection{Objetivo geral}
+
+Identificar, avaliar e selecionar artigos científicos
+que possam servir de base teórica para uma pesquisa
+sobre os efeitos da poluição de origem antrópica
+sobre a estrutura, a biodiversidade e o funcionamento
+dos ecossistemas recifais.
+\subsection{Objetivos específicos}
+
+\begin{itemize}
+
+    \item Estabelecer critérios de busca e seleção
+    de artigos científicos;
+
+    \item Identificar publicações científicas
+    relacionadas aos efeitos da poluição sobre
+    os ecossistemas recifais;
+
+    \item Verificar a confiabilidade e a relevância
+    científica dos periódicos;
+
+    \item Avaliar a pertinência temática e a clareza
+    metodológica dos artigos encontrados;
+
+    \item Identificar relações de complementaridade
+    entre os artigos selecionados;
+
+    \item Constituir uma base bibliográfica que
+    permita fundamentar uma pesquisa sob a
+    perspectiva da Ecologia Marinha.
+
+\end{itemize}
+
+\section{Metodologia}
+\subsection{Natureza e delimitação do levantamento bibliográfico}
+% Não denomine revisão sistemática sem um protocolo compatível e executado.
+O trabalho consiste em um levantamento bibliográfico de caráter exploratório, com critérios explícitos de busca, avaliação e seleção, sem pretensão de constituir uma revisão sistemática ou exaustiva da literatura. Foram buscados artigos científicos publicados entre 2016 e 2026, com preferência por periódicos de reconhecido prestígio internacional, revisão por pares e DOI (Digital Object Identifier). O conjunto pretendido compreende de três a seis artigos relacionados aos efeitos da poluição sobre os ecossistemas recifais.
+
+Os critérios de avaliação e seleção bibliográfica estabelecidos neste trabalho foram aplicados exclusivamente aos artigos destinados a constituir a base da pesquisa proposta. Referências adicionais foram utilizadas para a contextualização do tema e a fundamentação teórica, não estando necessariamente sujeitas aos mesmos critérios de seleção, incluindo
+a delimitação temporal.
+\subsection{Estratégia de busca bibliográfica}
+% Registre o que realmente foi feito, inclusive buscas assistidas, referências
+% encontradas por outras vias e eventuais alterações nos critérios.
+% Não invente contagens, datas, expressões ou filtros retrospectivamente.
+A busca bibliográfica foi realizada no Google Acadêmico, com intervalo de publicação de 2016 a 2026 e sem restrição de idioma. A Tabela~\ref{tab:busca} apresenta os parâmetros registrados.
+
+% A data 26/11/2026 foi mantida conforme o registro na tabela original.
+% Confirmar outras datas, expressões efetivamente usadas e buscas assistidas,
+% caso tenham participado da seleção.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Registro dos parâmetros da busca bibliográfica.}
+\label{tab:busca}
+\begin{tabularx}{\textwidth}{@{}p{0.31\textwidth}Y@{}}
+\toprule
+\textbf{Parâmetro} & \textbf{Registro}\\
+\midrule
+Ferramenta de busca & Google Acadêmico \\
+Data(s) de busca & 26/11/2026 \\
+Período de publicação & 2016--2026\\
+Idioma & Qualquer idioma\\
+Ordenação & Relevância e data\\
+Expressões de busca & Recifes; Corais; Poluição \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+% Exemplos de expressões sugeridas na etapa de planejamento (não são prova de uso):
+% "coral reefs" pollution impacts biodiversity
+% "coral reefs" pollution "community structure"
+% "coral reefs" pollution "ecosystem functioning"
+% "coral reefs" pollution "reef fish" diversity
+
+\subsection{Critérios de avaliação e seleção}
+% Diferencie critérios obrigatórios de preferenciais. DOI, indexação e quartil
+% são indicadores bibliográficos, não provas de validade metodológica.
+% A falta de acesso integral limita a análise, mas não implica baixa qualidade.
+A avaliação foi orientada pelos nove critérios apresentados na Tabela~\ref{tab:criterios}. Esses critérios foram adotados como parâmetros de seleção, sem aplicação de um limiar numérico obrigatório de inclusão. O atendimento aos critérios foi considerado em conjunto com a pertinência dos artigos ao tema e a complementaridade da bibliografia. Eventuais exceções devem ser justificadas no registro da seleção.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Critérios da matriz de avaliação bibliográfica.}
+\label{tab:criterios}
+\begin{tabularx}{\textwidth}{@{}c Y Y@{}}
+\toprule
+\textbf{N.} & \textbf{Critério} & \textbf{Evidência ou verificação} \\
+\midrule
+1 & Revisão por pares & Política editorial ou registro específico do artigo \\
+2 & Presença de DOI & Metadados do Zotero e página do artigo \\
+3 & Indexação na Scopus ou Web of Science & Base oficial e cobertura no ano de publicação \\
+4 & Preferência por periódico Q1 & Scopus: quartil do CiteScore, categoria
+    e ano de referência \\
+5 & Período de publicação & Ano registrado no artigo \\
+6 & Metodologia claramente definida & Leitura crítica da seção de métodos \\
+7 & Pertinência temática & Objetivo, resumo e texto integral \\
+8 & Acesso ao texto integral & Disponibilidade e conferência do PDF \\
+9 & Complementaridade & Comparação entre os estudos selecionados \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+\subsection{Organização e avaliação dos artigos}
+
+Foi criada uma coleção no Zotero para organizar as referências bibliográficas e os respectivos arquivos PDF dos artigos encontrados por meio das buscas no
+Google Acadêmico. O uso desse gerenciador bibliográfico facilitou a consulta aos metadados de cada publicação.
+
+Os metadados foram utilizados para verificar informações como o DOI e o ano de publicação, além de subsidiar a consulta a fontes externas para a confirmação da
+revisão por pares, da indexação e da classificação dos periódicos por quartis.
+
+A avaliação de outros critérios, como a pertinência temática, a clareza da descrição da metodologia científica e a complementaridade entre os artigos,
+dependeu da leitura e da análise de seu conteúdo.
+
+Para sistematizar o processo de avaliação, foi elaborada uma matriz de nove critérios em uma planilha Excel.
+A cada critério foi atribuído o mesmo peso, sendo conferido um ponto para cada critério atendido e zero para cada critério não atendido, resultando em uma pontuação máxima de nove pontos por artigo.
+
+Os critérios cuja verificação ainda não havia sido concluída foram classificados como pendentes, não sendo considerados resultados negativos. A pontuação representa o grau de atendimento aos critérios adotados, e não uma medida absoluta da qualidade científica de cada estudo. A decisão de inclusão deve considerar também a pertinência e a complementaridade dos trabalhos.
+
+\subsection{Procedimento de análise e seleção final}
+
+A seleção final foi realizada a partir dos resultados da matriz de avaliação bibliográfica, considerando a pontuação obtida por cada artigo, sua pertinência
+temática e sua contribuição para o conjunto de referências.
+
+A decisão de inclusão não esteve condicionada exclusivamente à pontuação obtida, sendo consideradas também a abrangência temática e a complementaridade dos estudos.
+
+Foram considerados tanto artigos originais de pesquisa quanto estudos de revisão e metanálise, desde que pertinentes aos objetivos da pesquisa proposta.
+
+\subsection{Fichamento bibliográfico}
+
+Como complemento à matriz de avaliação bibliográfica, foi realizado um fichamento simplificado dos artigos, contemplando seus objetivos, metodologia, principais resultados, conceitos ecológicos abordados, limitações e contribuições para a pesquisa pretendida.
+
+As informações foram organizadas em uma planilha
+Excel, permitindo uma análise comparativa dos artigos
+quanto à pertinência temática, à abrangência e à
+complementaridade dos estudos.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+ node distance=4.5mm,
+ etapa/.style={draw=black!55,rounded corners=2pt,align=center,text width=10cm,inner sep=4pt,font=\small},
+ seta/.style={-{Stealth[length=2mm]},thick,draw=black!65}]
+\node[etapa] (a) {Definição do tema e dos objetivos};
+\node[etapa,below=of a] (b) {Busca bibliográfica e registro das expressões e filtros};
+\node[etapa,below=of b] (c) {Triagem por título e resumo};
+\node[etapa,below=of c] (d) {Organização das referências e PDFs no Zotero};
+\node[etapa,below=of d] (e) {Avaliação multicritério no Excel};
+\node[etapa,below=of e] (f) {Comparação temática e metodológica};
+\node[etapa,below=of f] (g) {Seleção final e constituição da base bibliográfica};
+\foreach \x/\y in {a/b,b/c,c/d,d/e,e/f,f/g}{\draw[seta] (\x) -- (\y);}
+\end{tikzpicture}
+\caption{Fluxo metodológico da busca, avaliação e seleção bibliográfica.}
+\label{fig:workflow}
+\end{figure}
+\FloatBarrier
+
+\section{Resultados}
+\subsection{Seleção e caracterização dos estudos}
+% Cinco artigos atualmente na coleção; confirme a seleção após finalizar a matriz.
+A seleção final reúne cinco artigos, publicados entre 2016 e 2025, em quatro periódicos científicos. A Tabela~\ref{tab:artigos} apresenta a caracterização temática desse conjunto.
+
+Dos cinco artigos selecionados, quatro apresentam estreita relação temática entre si, abordando
+diferentes mecanismos de perturbação ambiental e seus efeitos sobre os corais e os processos ecológicos dos recifes.
+
+O quinto artigo, embora apresente menor convergência temática com os anteriores, contém informações
+relevantes para a pesquisa, ampliando sua abrangência ao abordar os efeitos da poluição sobre as comunidades de peixes recifais.
+
+Dessa forma, considera-se que os cinco artigos constituem uma base bibliográfica complementar
+e adequada aos objetivos da pesquisa proposta.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Caracterização dos artigos selecionados.}
+\label{tab:artigos}
+\begin{tabularx}{\textwidth}{@{}p{0.26\textwidth}Y Y@{}}
+\toprule
+\textbf{Referência} & \textbf{Agente de perturbação} & \textbf{Aspecto ecológico} \\
+\midrule
+\textcite{Lamb2018} & Resíduos plásticos & Doenças dos corais \\
+\textcite{Silbiger2018} & Enriquecimento por nutrientes & Funções ecossistêmicas \\
+\textcite{Zaneveld2016} & Nutrientes, sobrepesca e temperatura & Interações ecológicas e microbioma \\
+\textcite{Wakwella2020} & Sedimentação e sobrepesca & Sucessão e recrutamento \\
+\textcite{PlazasGomez2025} & Efluentes & Diversidade funcional dos peixes \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+
+\subsection{Resultados da avaliação bibliográfica}
+% Transcrever a pontuação efetivamente registrada na planilha Excel.
+% Não atribuir zero a uma pendência nem inventar uma decisão de inclusão.
+A Tabela~\ref{tab:pontuacao} apresenta os resultados consolidados da matriz de avaliação bibliográfica. O detalhamento dos nove critérios encontra-se no Apêndice~A, e os fichamentos, no Apêndice~B.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Consolidação da avaliação bibliográfica dos artigos.}
+\label{tab:pontuacao}
+\begin{tabularx}{\textwidth}{@{}Y c c c Y@{}}
+\toprule
+\textbf{Referência} & \textbf{Sim} & \textbf{Não} & \textbf{Pend.} & \textbf{Decisão} \\
+\midrule
+\textcite{Lamb2018} & 9 & 0 & 0 & Aprovado \\
+\textcite{Silbiger2018} & 9 & 0 & 0 & Aprovado \\
+\textcite{Zaneveld2016} & 9 & 0 & 0 & Aprovado \\
+\textcite{Wakwella2020} & 9 & 0 & 0 & Aprovado \\
+\textcite{PlazasGomez2025} & 8 & 1 & 0 & Aprovado \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+{\footnotesize Nota: Sim = critérios atendidos (pontuação de 0 a 9); Não = critérios não atendidos; Pend. = critérios pendentes.\par}
+\end{table}
+
+\FloatBarrier
+Conforme apresentado na Tabela~\ref{tab:pontuacao}, quatro dos cinco artigos avaliados atenderam integralmente aos nove critérios estabelecidos, enquanto o artigo de \textcite{PlazasGomez2025} atendeu a oito critérios, com não atendimento registrado no critério de complementaridade.
+
+Embora este último apresente menor convergência temática com os demais, sua inclusão foi considerada pertinente por ampliar a abrangência da pesquisa, contemplando os efeitos da poluição sobre as comunidades de peixes recifais.
+
+Dessa forma, os cinco artigos foram aprovados, respeitada a flexibilidade dos critérios de seleção  estabelecidos na metodologia.
+
+\section{Discussão}
+
+\subsection{Credibilidade editorial e adequação metodológica}
+
+A seleção dos artigos teve como uma de suas principais preocupações a confiabilidade dos periódicos. Para isso, foram considerados a adoção da revisão por pares, a indexação em bases bibliográficas reconhecidas e os indicadores bibliométricos das publicações.
+
+Foi dada preferência aos artigos publicados em periódicos classificados no primeiro quartil (Q1)
+do CiteScore conforme demonstrado na tabela \ref{tab:credibilidade_editorial}.
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Indicadores bibliométricos dos periódicos
+    selecionados -- ano-base 2025.}
+    \label{tab:credibilidade_editorial}
+
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.3}
+
+    \begin{tabularx}{\textwidth}{@{}Xrrrrrc@{}}
+        \toprule
+        \textbf{Periódico} &
+        \textbf{CiteScore} &
+        \textbf{Percentil} &
+        \textbf{Citações} &
+        \textbf{Docs.} &
+        \textbf{\% Cit.} &
+        \textbf{Q} \\
+        \midrule
+
+        Science
+        & 44,6 & 99 & 223.874 & 5.021 & 80 & Q1 \\
+
+        Nature Communications
+        & 24,3 & 98 & 900.394 & 37.086 & 87 & Q1 \\
+
+        Marine Pollution Bulletin
+        & 9,7 & 95 & 47.447 & 4.888 & 87 & Q1 \\
+
+        Proceedings of the Royal Society B:
+        Biological Sciences
+        & 6,1 & 89 & 13.620 & 2.221 & 78 & Q1 \\
+
+        \bottomrule
+    \end{tabularx}
+
+    \vspace{2mm}
+    \begin{minipage}{\textwidth}
+        \footnotesize
+        Fonte: Scopus Sources (consulta em 2026), 
+        conforme registros apresentados no Anexo~A.
+
+        Nota: indicadores relativos ao período de
+        2022 a 2025. O quartil corresponde ao maior
+        percentil do CiteScore.
+    \end{minipage}
+\end{table}
+\FloatBarrier
+
+Conforme apresentado na
+Tabela~\ref{tab:credibilidade_editorial}, os quatro periódicos encontram-se classificados no primeiro quartil em pelo menos uma de suas categorias científicas, com percentis iguais ou superiores a 89.
+
+Entretanto, cabe ressaltar que os indicadores editoriais e bibliométricos dos periódicos não
+constituem, isoladamente, evidências da validade científica de cada artigo.
+
+A adequação metodológica foi, portanto, avaliada individualmente por meio da leitura e do fichamento bibliográfico dos artigos, considerando a clareza dos objetivos, a descrição dos procedimentos metodológicos e a pertinência dos resultados para a pesquisa proposta.
+
+\Needspace{6\baselineskip}
+\subsection{Complementaridade e abrangência temática}
+A Tabela~\ref{tab:complementaridade} apresenta a abrangência temática dos estudos selecionados.
+
+Os artigos permitem investigar diferentes agentes de perturbação ambiental e seus efeitos sobre os organismos, as comunidades biológicas e o funcionamento dos ecossistemas recifais.
+
+A diversidade temática dos estudos permite ainda fundamentar uma futura discussão sobre os mecanismos de controle ecológico \textit{top-down} e \textit{bottom-up}, a biodiversidade e a resiliência dos recifes de corais.
+
+% Inserir na subseção sobre complementaridade dos artigos selecionados.
+% Requer booktabs, tabularx e array (já presentes no documento principal).
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Complementaridade temática dos cinco artigos selecionados.}
+    \label{tab:complementaridade}
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X *{5}{>{\centering\arraybackslash}p{1.95cm}}@{}}
+        \toprule
+        \textbf{Aspecto ecológico} &
+        \textbf{\shortstack{Lamb\\(2018)}} &
+        \textbf{\shortstack{Silbiger\\(2018)}} &
+        \textbf{\shortstack{Zaneveld\\(2016)}} &
+        \textbf{\shortstack{Wakwella\\(2020)}} &
+        \textbf{\shortstack{Plazas-\\Gómez\\(2025)}} \\
+        \midrule
+        Resíduos plásticos             & $\times$ &          &          &          &          \\
+        Eutrofização                   &          & $\times$ & $\times$ &          &          \\
+        Sobrepesca                     &          &          & $\times$ & $\times$ &          \\
+        Temperatura                    &          &          & $\times$ &          &          \\
+        Sedimentação                   &          &          &          & $\times$ &          \\
+        Efluentes domésticos           &          &          &          &          & $\times$ \\
+        Doenças dos corais             & $\times$ &          & $\times$ &          &          \\
+        Calcificação e dissolução      &          & $\times$ &          &          &          \\
+        Microbioma                     &          &          & $\times$ &          &          \\
+        Recrutamento                   &          &          &          & $\times$ &          \\
+        Sucessão ecológica             &          &          &          & $\times$ &          \\
+        Diversidade funcional          &          &          &          &          & $\times$ \\
+        Controle \textit{top-down}    &          &          & $\times$  & $\times$ &          \\
+        Controle \textit{bottom-up}   &          & $\times$ & $\times$  &          &          \\
+        \bottomrule
+    \end{tabularx}
+    \par\smallskip
+    \begin{minipage}{\textwidth}
+        \footnotesize
+        \textbf{Fonte:} Elaboração própria, com base nos artigos selecionados.\par
+        \textbf{Nota:} O símbolo $\times$ identifica os principais aspectos abordados em cada estudo. A ausência de marcação não implica que o aspecto esteja ausente do artigo.
+    \end{minipage}
+\end{table}
+\FloatBarrier
+
+\Needspace{5\baselineskip}
+\subsection{Limitações do levantamento bibliográfico}
+A busca bibliográfica foi delimitada ao período de 2016 a 2026, considerando a importância de se obterem evidências científicas recentes diante da intensificação dos eventos de branqueamento dos corais e das demais pressões ambientais sobre os ecossistemas recifais. Sob esse ponto de vista, considera-se pertinente o critério de delimitação temporal adotado.
+
+Entretanto, os efeitos do aumento da concentração de $\mathrm{CO_2}$ dissolvido na água do mar e da
+consequente acidificação oceânica não foram diretamente contemplados pelo conjunto de artigos selecionados.
+
+Considerando que os critérios de seleção bibliográfica admitem certa flexibilidade, a inclusão de estudos específicos sobre esse fenômeno poderá ser considerada em uma etapa posterior, de modo a ampliar a abrangência temática da pesquisa.
+
+Cabe ressaltar que o levantamento possui caráter exploratório e foi limitado a cinco artigos, não apresentando a pretensão de abranger toda a produção científica relacionada ao tema.
+
+
+\section{Conclusão}
+% Responder à questão norteadora deste levantamento, não à questão ecológica
+% que será objeto de uma pesquisa posterior. Não introduzir novos resultados.
+Entende-se, portanto, que o conjunto de artigos científicos selecionados apresenta pertinência
+temática, consistência metodológica e credibilidade editorial suficientes para fundamentar uma pesquisa sobre os efeitos da poluição de origem antrópica nos ecossistemas recifais e em suas comunidades biológicas associadas, consideradas as limitações de abrangência temática identificadas neste trabalho.
+
+
+% As cinco referências são geradas a partir dos metadados exportados do Zotero.
+% As citações já inseridas na tabela garantem a inclusão na bibliografia.
+\printbibliography[title={Referências}]
+
+% Apêndice opcional: retire se não fizer parte do trabalho.
+
+\clearpage
+\appendix
+
+% APÊNDICE A — Matriz de avaliação bibliográfica
+\includepdf[
+    pages=-,
+    landscape=true,
+    pagecommand={}
+]{Apendice_A_Matriz_Avaliacao.pdf}
+
+% APÊNDICE B — Fichamentos bibliográficos
+\includepdf[
+    pages=-,
+    pagecommand={}
+]{Apendice_B_Fichamentos.pdf}
+
+% ANEXO A — Evidências de indexação
+\clearpage
+
+\noindent
+{\sffamily\bfseries\fontsize{16bp}{19bp}\selectfont
+\color{corapendice}
+ANEXO A --- EVIDÊNCIAS DE INDEXAÇÃO\par}
+
+\vspace{0.5cm}
+
+% Primeira imagem
+\noindent
+\includegraphics[width=\textwidth]{Scopus.png}
+
+\par\vspace{0.5cm}
+
+% Segunda imagem
+\noindent
+\includegraphics[width=\textwidth]{Nature.png}
+
+\par\vspace{0.1cm}
+
+% Nota de fonte
+\noindent
+{\footnotesize
+\textbf{Fonte:} Scopus Sources, consulta realizada
+em 2026. Indicadores bibliométricos do ano-base 2025.
+\par}
+
+\end{document}
